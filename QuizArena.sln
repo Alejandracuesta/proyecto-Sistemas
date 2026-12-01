@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.0.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuizArena.Servidor", "QuizArena.Servidor\QuizArena.Servidor.csproj", "{FB68076F-67DF-4180-B104-54B31B5D3450}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuizArena.Cliente", "QuizArena.Cliente\QuizArena.Cliente.csproj", "{F6196EB3-D099-445B-883A-167CBBD85047}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FB68076F-67DF-4180-B104-54B31B5D3450}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB68076F-67DF-4180-B104-54B31B5D3450}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB68076F-67DF-4180-B104-54B31B5D3450}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB68076F-67DF-4180-B104-54B31B5D3450}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F6196EB3-D099-445B-883A-167CBBD85047}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6196EB3-D099-445B-883A-167CBBD85047}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6196EB3-D099-445B-883A-167CBBD85047}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6196EB3-D099-445B-883A-167CBBD85047}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

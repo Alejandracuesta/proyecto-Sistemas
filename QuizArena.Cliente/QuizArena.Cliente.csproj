@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Windows escala las ventanas según el escalado de la pantalla (125 %, 150 %...) -->
+    <ApplicationHighDpiMode>DpiUnawareGdiScaled</ApplicationHighDpiMode>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Mismos contratos (DTO) que el servidor, sin duplicar código -->
+    <Compile Include="..\QuizArena.Servidor\Contratos.cs" Link="Contratos.cs" />
+  </ItemGroup>
+
+</Project>

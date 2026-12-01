@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Compilación
+**/bin/
+**/obj/
+
+# Base de datos SQLite local (se crea sola al arrancar el servidor)
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Archivos que envía Claude al chat
+Claude outputs/

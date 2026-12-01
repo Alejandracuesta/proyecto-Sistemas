@@ -1,0 +1,1122 @@
+[
+ {
+  "categoria": "Geografía",
+  "dificultad": "Facil",
+  "enunciado": "¿Cuál es la capital de Francia?",
+  "opcionA": "Roma",
+  "opcionB": "París",
+  "opcionC": "Madrid",
+  "opcionD": "Berlín",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Geografía",
+  "dificultad": "Media",
+  "enunciado": "¿Cuál es la capital de Australia?",
+  "opcionA": "Sídney",
+  "opcionB": "Melbourne",
+  "opcionC": "Canberra",
+  "opcionD": "Perth",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Geografía",
+  "dificultad": "Dificil",
+  "enunciado": "¿Cuál es la capital de Mongolia?",
+  "opcionA": "Biskek",
+  "opcionB": "Taskent",
+  "opcionC": "Astaná",
+  "opcionD": "Ulán Bator",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Ciencia",
+  "dificultad": "Facil",
+  "enunciado": "¿Qué planeta es conocido como el planeta rojo?",
+  "opcionA": "Venus",
+  "opcionB": "Marte",
+  "opcionC": "Saturno",
+  "opcionD": "Neptuno",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Ciencia",
+  "dificultad": "Media",
+  "enunciado": "¿Qué elemento químico tiene el símbolo Au?",
+  "opcionA": "Oro",
+  "opcionB": "Plata",
+  "opcionC": "Cobre",
+  "opcionD": "Aluminio",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Ciencia",
+  "dificultad": "Dificil",
+  "enunciado": "¿Qué magnitud eléctrica mide un amperímetro?",
+  "opcionA": "Resistencia",
+  "opcionB": "Tensión",
+  "opcionC": "Intensidad de corriente",
+  "opcionD": "Capacitancia",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Historia",
+  "dificultad": "Facil",
+  "enunciado": "¿En qué año llegó Cristóbal Colón a América?",
+  "opcionA": "1485",
+  "opcionB": "1492",
+  "opcionC": "1500",
+  "opcionD": "1512",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Historia",
+  "dificultad": "Media",
+  "enunciado": "¿En qué año comenzó la Primera Guerra Mundial?",
+  "opcionA": "1905",
+  "opcionB": "1912",
+  "opcionC": "1914",
+  "opcionD": "1918",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Historia",
+  "dificultad": "Dificil",
+  "enunciado": "¿Qué civilización construyó Machu Picchu?",
+  "opcionA": "Maya",
+  "opcionB": "Azteca",
+  "opcionC": "Olmeca",
+  "opcionD": "Inca",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Tecnología",
+  "dificultad": "Facil",
+  "enunciado": "¿Cuántos bits contiene un byte?",
+  "opcionA": "4",
+  "opcionB": "8",
+  "opcionC": "16",
+  "opcionD": "32",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Tecnología",
+  "dificultad": "Media",
+  "enunciado": "¿Qué estructura de datos sigue el principio FIFO?",
+  "opcionA": "Pila",
+  "opcionB": "Árbol binario",
+  "opcionC": "Cola",
+  "opcionD": "Tabla hash",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Tecnología",
+  "dificultad": "Dificil",
+  "enunciado": "¿Qué algoritmo de ordenación tiene complejidad promedio O(n log n)?",
+  "opcionA": "Bubble Sort",
+  "opcionB": "Insertion Sort",
+  "opcionC": "Selection Sort",
+  "opcionD": "Quick Sort",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Arte y literatura",
+  "dificultad": "Facil",
+  "enunciado": "¿Quién escribió «Don Quijote de la Mancha»?",
+  "opcionA": "Garcilaso de la Vega",
+  "opcionB": "Francisco de Quevedo",
+  "opcionC": "Miguel de Cervantes",
+  "opcionD": "Lope de Vega",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Arte y literatura",
+  "dificultad": "Facil",
+  "enunciado": "¿Quién pintó «La Gioconda»?",
+  "opcionA": "Sandro Botticelli",
+  "opcionB": "Miguel Ángel",
+  "opcionC": "Leonardo da Vinci",
+  "opcionD": "Rafael",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Arte y literatura",
+  "dificultad": "Facil",
+  "enunciado": "¿Qué pintor español pintó el «Guernica»?",
+  "opcionA": "Joan Miró",
+  "opcionB": "Pablo Picasso",
+  "opcionC": "Diego Velázquez",
+  "opcionD": "Salvador Dalí",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Arte y literatura",
+  "dificultad": "Facil",
+  "enunciado": "¿Quién escribió «Romeo y Julieta»?",
+  "opcionA": "Charles Dickens",
+  "opcionB": "William Shakespeare",
+  "opcionC": "Oscar Wilde",
+  "opcionD": "Christopher Marlowe",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Arte y literatura",
+  "dificultad": "Media",
+  "enunciado": "¿En qué museo se expone «Las meninas» de Velázquez?",
+  "opcionA": "Museo Reina Sofía",
+  "opcionB": "Museo del Louvre",
+  "opcionC": "Museo del Prado",
+  "opcionD": "Museo Thyssen-Bornemisza",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Arte y literatura",
+  "dificultad": "Media",
+  "enunciado": "¿Qué autor colombiano escribió «Cien años de soledad»?",
+  "opcionA": "Pablo Neruda",
+  "opcionB": "Mario Vargas Llosa",
+  "opcionC": "Gabriel García Márquez",
+  "opcionD": "Julio Cortázar",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Arte y literatura",
+  "dificultad": "Media",
+  "enunciado": "¿Cuántos versos tiene un soneto clásico?",
+  "opcionA": "14",
+  "opcionB": "10",
+  "opcionC": "16",
+  "opcionD": "12",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Arte y literatura",
+  "dificultad": "Media",
+  "enunciado": "¿Qué escultor creó «El pensador»?",
+  "opcionA": "Miguel Ángel",
+  "opcionB": "Auguste Rodin",
+  "opcionC": "Antonio Canova",
+  "opcionD": "Donatello",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Arte y literatura",
+  "dificultad": "Dificil",
+  "enunciado": "¿Qué movimiento artístico encabezó André Breton con su manifiesto de 1924?",
+  "opcionA": "Surrealismo",
+  "opcionB": "Futurismo",
+  "opcionC": "Dadaísmo",
+  "opcionD": "Cubismo",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Arte y literatura",
+  "dificultad": "Dificil",
+  "enunciado": "¿Qué escritor argentino es autor de «El Aleph»?",
+  "opcionA": "Ernesto Sabato",
+  "opcionB": "Julio Cortázar",
+  "opcionC": "Adolfo Bioy Casares",
+  "opcionD": "Jorge Luis Borges",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Ciencia",
+  "dificultad": "Facil",
+  "enunciado": "¿Cuál es la fórmula química del agua?",
+  "opcionA": "H2O2",
+  "opcionB": "H2O",
+  "opcionC": "CO2",
+  "opcionD": "O2",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Ciencia",
+  "dificultad": "Facil",
+  "enunciado": "¿Cuántos huesos tiene el cuerpo humano adulto?",
+  "opcionA": "206",
+  "opcionB": "156",
+  "opcionC": "306",
+  "opcionD": "256",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Ciencia",
+  "dificultad": "Facil",
+  "enunciado": "¿Qué gas absorben las plantas durante la fotosíntesis?",
+  "opcionA": "Helio",
+  "opcionB": "Oxígeno",
+  "opcionC": "Dióxido de carbono",
+  "opcionD": "Nitrógeno",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Ciencia",
+  "dificultad": "Facil",
+  "enunciado": "¿Cuál es el planeta más grande del sistema solar?",
+  "opcionA": "Júpiter",
+  "opcionB": "Saturno",
+  "opcionC": "Tierra",
+  "opcionD": "Neptuno",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Ciencia",
+  "dificultad": "Media",
+  "enunciado": "¿Cuál es la velocidad aproximada de la luz en el vacío?",
+  "opcionA": "3.000.000 km/s",
+  "opcionB": "30.000 km/s",
+  "opcionC": "150.000 km/s",
+  "opcionD": "300.000 km/s",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Ciencia",
+  "dificultad": "Media",
+  "enunciado": "¿Qué orgánulo celular produce la mayor parte del ATP?",
+  "opcionA": "Ribosoma",
+  "opcionB": "Mitocondria",
+  "opcionC": "Lisosoma",
+  "opcionD": "Aparato de Golgi",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Ciencia",
+  "dificultad": "Media",
+  "enunciado": "¿Cuál es el elemento químico más abundante en el universo?",
+  "opcionA": "Oxígeno",
+  "opcionB": "Carbono",
+  "opcionC": "Helio",
+  "opcionD": "Hidrógeno",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Ciencia",
+  "dificultad": "Media",
+  "enunciado": "¿Qué científico formuló la teoría de la relatividad?",
+  "opcionA": "Isaac Newton",
+  "opcionB": "Niels Bohr",
+  "opcionC": "Galileo Galilei",
+  "opcionD": "Albert Einstein",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Ciencia",
+  "dificultad": "Dificil",
+  "enunciado": "¿Cuál es el número atómico del carbono?",
+  "opcionA": "14",
+  "opcionB": "12",
+  "opcionC": "6",
+  "opcionD": "8",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Ciencia",
+  "dificultad": "Dificil",
+  "enunciado": "¿Qué constante relaciona la energía de un fotón con su frecuencia?",
+  "opcionA": "Constante de Avogadro",
+  "opcionB": "Constante de Coulomb",
+  "opcionC": "Constante de Boltzmann",
+  "opcionD": "Constante de Planck",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Cine y series",
+  "dificultad": "Facil",
+  "enunciado": "¿Qué película de James Cameron de 1997 narra el hundimiento de un famoso transatlántico?",
+  "opcionA": "Mentiras arriesgadas",
+  "opcionB": "Abyss",
+  "opcionC": "Avatar",
+  "opcionD": "Titanic",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Cine y series",
+  "dificultad": "Facil",
+  "enunciado": "¿Cómo se llama el joven mago protagonista de la saga creada por J. K. Rowling?",
+  "opcionA": "Merlín",
+  "opcionB": "Gandalf",
+  "opcionC": "Harry Potter",
+  "opcionD": "Percy Jackson",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Cine y series",
+  "dificultad": "Facil",
+  "enunciado": "¿Quién dirigió «Parque Jurásico» (1993)?",
+  "opcionA": "Ridley Scott",
+  "opcionB": "George Lucas",
+  "opcionC": "Steven Spielberg",
+  "opcionD": "James Cameron",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Cine y series",
+  "dificultad": "Facil",
+  "enunciado": "¿En qué ciudad ficticia vive Batman?",
+  "opcionA": "Gotham City",
+  "opcionB": "Central City",
+  "opcionC": "Star City",
+  "opcionD": "Metrópolis",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Cine y series",
+  "dificultad": "Media",
+  "enunciado": "¿Qué serie está ambientada en los Siete Reinos de Poniente?",
+  "opcionA": "Juego de tronos",
+  "opcionB": "The Witcher",
+  "opcionC": "Vikingos",
+  "opcionD": "Los anillos de poder",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Cine y series",
+  "dificultad": "Media",
+  "enunciado": "¿Cómo se llama el profesor de química protagonista de «Breaking Bad»?",
+  "opcionA": "Jesse Pinkman",
+  "opcionB": "Saul Goodman",
+  "opcionC": "Hank Schrader",
+  "opcionD": "Walter White",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Cine y series",
+  "dificultad": "Media",
+  "enunciado": "¿Qué película de Alfred Hitchcock contiene la famosa escena de la ducha en el motel Bates?",
+  "opcionA": "Vértigo",
+  "opcionB": "Los pájaros",
+  "opcionC": "La ventana indiscreta",
+  "opcionD": "Psicosis",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Cine y series",
+  "dificultad": "Media",
+  "enunciado": "¿Cuál fue la primera película de habla no inglesa en ganar el Óscar a mejor película?",
+  "opcionA": "La vida es bella",
+  "opcionB": "Amélie",
+  "opcionC": "Roma",
+  "opcionD": "Parásitos",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Cine y series",
+  "dificultad": "Dificil",
+  "enunciado": "¿Cuántos Óscar ganó «El señor de los anillos: El retorno del rey»?",
+  "opcionA": "9",
+  "opcionB": "13",
+  "opcionC": "7",
+  "opcionD": "11",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Cine y series",
+  "dificultad": "Dificil",
+  "enunciado": "¿Por qué película ganó Pedro Almodóvar el Óscar al mejor guion original?",
+  "opcionA": "Hable con ella",
+  "opcionB": "Volver",
+  "opcionC": "Todo sobre mi madre",
+  "opcionD": "Mujeres al borde de un ataque de nervios",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Cultura general",
+  "dificultad": "Facil",
+  "enunciado": "¿Cuántos días tiene un año bisiesto?",
+  "opcionA": "364",
+  "opcionB": "366",
+  "opcionC": "365",
+  "opcionD": "367",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Cultura general",
+  "dificultad": "Facil",
+  "enunciado": "¿Cuántos colores tiene el arcoíris según la tradición?",
+  "opcionA": "8",
+  "opcionB": "5",
+  "opcionC": "6",
+  "opcionD": "7",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Cultura general",
+  "dificultad": "Facil",
+  "enunciado": "¿Cuántos lados tiene un hexágono?",
+  "opcionA": "6",
+  "opcionB": "5",
+  "opcionC": "7",
+  "opcionD": "8",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Cultura general",
+  "dificultad": "Facil",
+  "enunciado": "¿Qué número romano representa el 10?",
+  "opcionA": "X",
+  "opcionB": "C",
+  "opcionC": "L",
+  "opcionD": "V",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Cultura general",
+  "dificultad": "Media",
+  "enunciado": "¿Qué idioma tiene más hablantes nativos en el mundo?",
+  "opcionA": "Español",
+  "opcionB": "Chino mandarín",
+  "opcionC": "Inglés",
+  "opcionD": "Hindi",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Cultura general",
+  "dificultad": "Media",
+  "enunciado": "¿Cuál es la moneda oficial de Japón?",
+  "opcionA": "Rupia",
+  "opcionB": "Yen",
+  "opcionC": "Yuan",
+  "opcionD": "Won",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Cultura general",
+  "dificultad": "Media",
+  "enunciado": "¿Cuántas cartas tiene una baraja francesa sin comodines?",
+  "opcionA": "52",
+  "opcionB": "48",
+  "opcionC": "40",
+  "opcionD": "54",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Cultura general",
+  "dificultad": "Media",
+  "enunciado": "¿En qué fecha se celebra el Día de la Constitución en España?",
+  "opcionA": "8 de diciembre",
+  "opcionB": "12 de octubre",
+  "opcionC": "1 de mayo",
+  "opcionD": "6 de diciembre",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Cultura general",
+  "dificultad": "Dificil",
+  "enunciado": "¿Cómo se escribe el año 1999 en números romanos?",
+  "opcionA": "MCMXCVIIII",
+  "opcionB": "MCMXCIX",
+  "opcionC": "MIM",
+  "opcionD": "MDCCCXCIX",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Cultura general",
+  "dificultad": "Dificil",
+  "enunciado": "¿Cuántos husos horarios oficiales tiene Rusia?",
+  "opcionA": "13",
+  "opcionB": "9",
+  "opcionC": "7",
+  "opcionD": "11",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Deportes",
+  "dificultad": "Facil",
+  "enunciado": "¿Cuántos jugadores tiene un equipo de fútbol en el campo?",
+  "opcionA": "12",
+  "opcionB": "10",
+  "opcionC": "9",
+  "opcionD": "11",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Deportes",
+  "dificultad": "Facil",
+  "enunciado": "¿Qué deporte se juega con raqueta y volante?",
+  "opcionA": "Squash",
+  "opcionB": "Pádel",
+  "opcionC": "Bádminton",
+  "opcionD": "Tenis",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Deportes",
+  "dificultad": "Facil",
+  "enunciado": "¿Cada cuántos años se celebran los Juegos Olímpicos de verano?",
+  "opcionA": "2",
+  "opcionB": "4",
+  "opcionC": "5",
+  "opcionD": "3",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Deportes",
+  "dificultad": "Facil",
+  "enunciado": "¿Qué selección ganó el Mundial de fútbol de 2010?",
+  "opcionA": "Alemania",
+  "opcionB": "España",
+  "opcionC": "Brasil",
+  "opcionD": "Países Bajos",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Deportes",
+  "dificultad": "Media",
+  "enunciado": "¿Cuántos puntos vale un tiro libre anotado en baloncesto?",
+  "opcionA": "2",
+  "opcionB": "1",
+  "opcionC": "3",
+  "opcionD": "0",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Deportes",
+  "dificultad": "Media",
+  "enunciado": "¿Qué tenista ha ganado más veces Roland Garros?",
+  "opcionA": "Novak Djokovic",
+  "opcionB": "Roger Federer",
+  "opcionC": "Björn Borg",
+  "opcionD": "Rafael Nadal",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Deportes",
+  "dificultad": "Media",
+  "enunciado": "¿Cuál es la distancia oficial de un maratón?",
+  "opcionA": "40 km",
+  "opcionB": "45,5 km",
+  "opcionC": "42,195 km",
+  "opcionD": "42 km",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Deportes",
+  "dificultad": "Media",
+  "enunciado": "¿En qué ciudad se celebraron los Juegos Olímpicos de 1992?",
+  "opcionA": "Madrid",
+  "opcionB": "Seúl",
+  "opcionC": "Atlanta",
+  "opcionD": "Barcelona",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Deportes",
+  "dificultad": "Dificil",
+  "enunciado": "¿Cuántos jugadores por equipo hay en el campo en el rugby a quince?",
+  "opcionA": "7",
+  "opcionB": "13",
+  "opcionC": "11",
+  "opcionD": "15",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Deportes",
+  "dificultad": "Dificil",
+  "enunciado": "¿Cuántos títulos de Grand Slam individuales ganó Rafael Nadal?",
+  "opcionA": "24",
+  "opcionB": "22",
+  "opcionC": "18",
+  "opcionD": "20",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Geografía",
+  "dificultad": "Facil",
+  "enunciado": "¿Cuál es el océano más grande del mundo?",
+  "opcionA": "Atlántico",
+  "opcionB": "Pacífico",
+  "opcionC": "Ártico",
+  "opcionD": "Índico",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Geografía",
+  "dificultad": "Facil",
+  "enunciado": "¿Cuál es la capital de Italia?",
+  "opcionA": "Florencia",
+  "opcionB": "Milán",
+  "opcionC": "Venecia",
+  "opcionD": "Roma",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Geografía",
+  "dificultad": "Facil",
+  "enunciado": "¿En qué continente se encuentra Kenia?",
+  "opcionA": "Oceanía",
+  "opcionB": "África",
+  "opcionC": "Asia",
+  "opcionD": "América del Sur",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Geografía",
+  "dificultad": "Facil",
+  "enunciado": "¿Cuál es el país más grande del mundo por superficie?",
+  "opcionA": "Canadá",
+  "opcionB": "China",
+  "opcionC": "Rusia",
+  "opcionD": "Estados Unidos",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Geografía",
+  "dificultad": "Media",
+  "enunciado": "¿Cuál es la montaña más alta del mundo sobre el nivel del mar?",
+  "opcionA": "Everest",
+  "opcionB": "Kangchenjunga",
+  "opcionC": "Aconcagua",
+  "opcionD": "K2",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Geografía",
+  "dificultad": "Media",
+  "enunciado": "¿Cuál es la capital de Canadá?",
+  "opcionA": "Montreal",
+  "opcionB": "Ottawa",
+  "opcionC": "Toronto",
+  "opcionD": "Vancouver",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Geografía",
+  "dificultad": "Media",
+  "enunciado": "¿Cuál es el desierto cálido más grande del mundo?",
+  "opcionA": "Sahara",
+  "opcionB": "Kalahari",
+  "opcionC": "Atacama",
+  "opcionD": "Gobi",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Geografía",
+  "dificultad": "Media",
+  "enunciado": "¿Qué río atraviesa la ciudad de Budapest?",
+  "opcionA": "Elba",
+  "opcionB": "Rin",
+  "opcionC": "Danubio",
+  "opcionD": "Vístula",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Geografía",
+  "dificultad": "Dificil",
+  "enunciado": "¿Cuál es el lago más profundo del mundo?",
+  "opcionA": "Titicaca",
+  "opcionB": "Baikal",
+  "opcionC": "Tanganica",
+  "opcionD": "Superior",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Geografía",
+  "dificultad": "Dificil",
+  "enunciado": "¿Cuál es la capital de Nueva Zelanda?",
+  "opcionA": "Wellington",
+  "opcionB": "Christchurch",
+  "opcionC": "Hamilton",
+  "opcionD": "Auckland",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Historia",
+  "dificultad": "Facil",
+  "enunciado": "¿En qué año terminó la Segunda Guerra Mundial?",
+  "opcionA": "1944",
+  "opcionB": "1939",
+  "opcionC": "1945",
+  "opcionD": "1950",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Historia",
+  "dificultad": "Facil",
+  "enunciado": "¿Quién fue el primer ser humano en pisar la Luna?",
+  "opcionA": "Yuri Gagarin",
+  "opcionB": "Michael Collins",
+  "opcionC": "Neil Armstrong",
+  "opcionD": "Buzz Aldrin",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Historia",
+  "dificultad": "Facil",
+  "enunciado": "¿En qué año cayó el muro de Berlín?",
+  "opcionA": "1979",
+  "opcionB": "1985",
+  "opcionC": "1991",
+  "opcionD": "1989",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Historia",
+  "dificultad": "Facil",
+  "enunciado": "¿Qué civilización construyó las pirámides de Guiza?",
+  "opcionA": "Romana",
+  "opcionB": "Persa",
+  "opcionC": "Griega",
+  "opcionD": "Egipcia",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Historia",
+  "dificultad": "Media",
+  "enunciado": "¿En qué año se aprobó la Constitución española vigente?",
+  "opcionA": "1931",
+  "opcionB": "1981",
+  "opcionC": "1975",
+  "opcionD": "1978",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Historia",
+  "dificultad": "Media",
+  "enunciado": "¿Qué emperador francés fue derrotado en la batalla de Waterloo?",
+  "opcionA": "Napoleón III",
+  "opcionB": "Napoleón Bonaparte",
+  "opcionC": "Luis XIV",
+  "opcionD": "Carlomagno",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Historia",
+  "dificultad": "Media",
+  "enunciado": "¿Quiénes fueron conocidos como los Reyes Católicos?",
+  "opcionA": "Isabel I de Castilla y Fernando II de Aragón",
+  "opcionB": "Felipe V y María Luisa de Saboya",
+  "opcionC": "Felipe II e Isabel de Valois",
+  "opcionD": "Carlos I e Isabel de Portugal",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Historia",
+  "dificultad": "Media",
+  "enunciado": "¿En qué año comenzó la Revolución francesa?",
+  "opcionA": "1789",
+  "opcionB": "1776",
+  "opcionC": "1815",
+  "opcionD": "1799",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Historia",
+  "dificultad": "Dificil",
+  "enunciado": "¿Qué batalla naval de 1571 enfrentó a la Liga Santa contra el Imperio otomano?",
+  "opcionA": "Batalla de Pavía",
+  "opcionB": "Batalla de Lepanto",
+  "opcionC": "Batalla de Rocroi",
+  "opcionD": "Batalla de Trafalgar",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Historia",
+  "dificultad": "Dificil",
+  "enunciado": "¿Quién fue el primer emperador de Roma?",
+  "opcionA": "Augusto",
+  "opcionB": "Julio César",
+  "opcionC": "Trajano",
+  "opcionD": "Nerón",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Música",
+  "dificultad": "Facil",
+  "enunciado": "¿Cuántas cuerdas tiene una guitarra española estándar?",
+  "opcionA": "6",
+  "opcionB": "7",
+  "opcionC": "5",
+  "opcionD": "4",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Música",
+  "dificultad": "Facil",
+  "enunciado": "¿De qué país era el grupo The Beatles?",
+  "opcionA": "Estados Unidos",
+  "opcionB": "Irlanda",
+  "opcionC": "Reino Unido",
+  "opcionD": "Australia",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Música",
+  "dificultad": "Facil",
+  "enunciado": "¿Qué compositor alemán siguió componiendo a pesar de quedarse sordo?",
+  "opcionA": "Johannes Brahms",
+  "opcionB": "Johann Sebastian Bach",
+  "opcionC": "Ludwig van Beethoven",
+  "opcionD": "Richard Wagner",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Música",
+  "dificultad": "Facil",
+  "enunciado": "¿Cuántas notas tiene la escala musical diatónica?",
+  "opcionA": "5",
+  "opcionB": "8",
+  "opcionC": "7",
+  "opcionD": "12",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Música",
+  "dificultad": "Media",
+  "enunciado": "¿Qué cantante es conocido como el «Rey del Pop»?",
+  "opcionA": "Prince",
+  "opcionB": "Freddie Mercury",
+  "opcionC": "Michael Jackson",
+  "opcionD": "Elvis Presley",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Música",
+  "dificultad": "Media",
+  "enunciado": "¿Qué compositor escribió «Las cuatro estaciones»?",
+  "opcionA": "Joseph Haydn",
+  "opcionB": "Antonio Vivaldi",
+  "opcionC": "Georg Friedrich Händel",
+  "opcionD": "Wolfgang Amadeus Mozart",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Música",
+  "dificultad": "Media",
+  "enunciado": "¿Cuántas teclas tiene un piano estándar?",
+  "opcionA": "96",
+  "opcionB": "88",
+  "opcionC": "72",
+  "opcionD": "76",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Música",
+  "dificultad": "Media",
+  "enunciado": "¿En qué país nació el tango?",
+  "opcionA": "Argentina",
+  "opcionB": "Brasil",
+  "opcionC": "Cuba",
+  "opcionD": "España",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Música",
+  "dificultad": "Dificil",
+  "enunciado": "¿Qué compositor español escribió el «Concierto de Aranjuez»?",
+  "opcionA": "Joaquín Rodrigo",
+  "opcionB": "Enrique Granados",
+  "opcionC": "Manuel de Falla",
+  "opcionD": "Isaac Albéniz",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Música",
+  "dificultad": "Dificil",
+  "enunciado": "¿Qué ópera de Georges Bizet está ambientada en Sevilla?",
+  "opcionA": "La traviata",
+  "opcionB": "Tosca",
+  "opcionC": "Carmen",
+  "opcionD": "Aida",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Naturaleza",
+  "dificultad": "Facil",
+  "enunciado": "¿Cuál es el animal terrestre más rápido?",
+  "opcionA": "Caballo",
+  "opcionB": "Antílope",
+  "opcionC": "Guepardo",
+  "opcionD": "León",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Naturaleza",
+  "dificultad": "Facil",
+  "enunciado": "¿Cuál es el animal más grande del mundo?",
+  "opcionA": "Cachalote",
+  "opcionB": "Elefante africano",
+  "opcionC": "Ballena azul",
+  "opcionD": "Tiburón ballena",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Naturaleza",
+  "dificultad": "Facil",
+  "enunciado": "¿Cuántas patas tiene una araña?",
+  "opcionA": "8",
+  "opcionB": "12",
+  "opcionC": "10",
+  "opcionD": "6",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Naturaleza",
+  "dificultad": "Facil",
+  "enunciado": "¿Qué animal es conocido como el rey de la selva?",
+  "opcionA": "Gorila",
+  "opcionB": "Tigre",
+  "opcionC": "León",
+  "opcionD": "Jaguar",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Naturaleza",
+  "dificultad": "Media",
+  "enunciado": "¿Cómo se llama el proceso por el que una oruga se convierte en mariposa?",
+  "opcionA": "Metamorfosis",
+  "opcionB": "Mitosis",
+  "opcionC": "Fotosíntesis",
+  "opcionD": "Ósmosis",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Naturaleza",
+  "dificultad": "Media",
+  "enunciado": "¿Qué árbol produce bellotas?",
+  "opcionA": "Pino",
+  "opcionB": "Olivo",
+  "opcionC": "Castaño",
+  "opcionD": "Encina",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Naturaleza",
+  "dificultad": "Media",
+  "enunciado": "¿Cuál es el ave más grande del mundo?",
+  "opcionA": "Emú",
+  "opcionB": "Cóndor andino",
+  "opcionC": "Avestruz",
+  "opcionD": "Albatros",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Naturaleza",
+  "dificultad": "Media",
+  "enunciado": "¿Cuál de estos animales es un marsupial?",
+  "opcionA": "Murciélago",
+  "opcionB": "Nutria",
+  "opcionC": "Canguro",
+  "opcionD": "Mapache",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Naturaleza",
+  "dificultad": "Dificil",
+  "enunciado": "¿Cuántos corazones tiene un pulpo?",
+  "opcionA": "4",
+  "opcionB": "3",
+  "opcionC": "2",
+  "opcionD": "1",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Naturaleza",
+  "dificultad": "Dificil",
+  "enunciado": "¿A qué grupo de animales pertenece el ajolote?",
+  "opcionA": "Peces",
+  "opcionB": "Anfibios",
+  "opcionC": "Mamíferos",
+  "opcionD": "Reptiles",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Tecnología y videojuegos",
+  "dificultad": "Facil",
+  "enunciado": "¿Qué significan las siglas CPU?",
+  "opcionA": "Procesador de usuario central",
+  "opcionB": "Unidad de control personal",
+  "opcionC": "Unidad de cálculo programable",
+  "opcionD": "Unidad central de procesamiento",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Tecnología y videojuegos",
+  "dificultad": "Facil",
+  "enunciado": "¿Qué empresa creó el sistema operativo Windows?",
+  "opcionA": "Google",
+  "opcionB": "Apple",
+  "opcionC": "IBM",
+  "opcionD": "Microsoft",
+  "correcta": "D"
+ },
+ {
+  "categoria": "Tecnología y videojuegos",
+  "dificultad": "Facil",
+  "enunciado": "¿Cómo se llama el fontanero protagonista de los juegos de plataformas de Nintendo?",
+  "opcionA": "Mario",
+  "opcionB": "Link",
+  "opcionC": "Luigi",
+  "opcionD": "Wario",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Tecnología y videojuegos",
+  "dificultad": "Facil",
+  "enunciado": "¿Qué empresa fabrica la consola PlayStation?",
+  "opcionA": "Sony",
+  "opcionB": "Nintendo",
+  "opcionC": "Microsoft",
+  "opcionD": "Sega",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Tecnología y videojuegos",
+  "dificultad": "Media",
+  "enunciado": "¿Qué lenguaje se usa principalmente para dar estilo a las páginas web?",
+  "opcionA": "Python",
+  "opcionB": "CSS",
+  "opcionC": "HTML",
+  "opcionD": "SQL",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Tecnología y videojuegos",
+  "dificultad": "Media",
+  "enunciado": "¿En qué año se presentó el primer iPhone?",
+  "opcionA": "2005",
+  "opcionB": "2010",
+  "opcionC": "2007",
+  "opcionD": "2009",
+  "correcta": "C"
+ },
+ {
+  "categoria": "Tecnología y videojuegos",
+  "dificultad": "Media",
+  "enunciado": "¿Qué videojuego de construcción con bloques creó Markus «Notch» Persson?",
+  "opcionA": "Fortnite",
+  "opcionB": "Minecraft",
+  "opcionC": "Terraria",
+  "opcionD": "Roblox",
+  "correcta": "B"
+ },
+ {
+  "categoria": "Tecnología y videojuegos",
+  "dificultad": "Media",
+  "enunciado": "¿Qué protocolo permite navegar por la web de forma cifrada?",
+  "opcionA": "HTTPS",
+  "opcionB": "HTTP",
+  "opcionC": "FTP",
+  "opcionD": "SMTP",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Tecnología y videojuegos",
+  "dificultad": "Dificil",
+  "enunciado": "¿Quién es considerada la primera programadora de la historia?",
+  "opcionA": "Ada Lovelace",
+  "opcionB": "Hedy Lamarr",
+  "opcionC": "Margaret Hamilton",
+  "opcionD": "Grace Hopper",
+  "correcta": "A"
+ },
+ {
+  "categoria": "Tecnología y videojuegos",
+  "dificultad": "Dificil",
+  "enunciado": "¿Qué número decimal corresponde al binario 1010?",
+  "opcionA": "8",
+  "opcionB": "5",
+  "opcionC": "12",
+  "opcionD": "10",
+  "correcta": "D"
+ }
+]
