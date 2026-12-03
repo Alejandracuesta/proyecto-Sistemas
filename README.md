@@ -4,7 +4,6 @@ Juego de preguntas tipo trivial, multijugador, con modo **individual** y **por e
 Aplicación distribuida en .NET 10: un **servidor REST** (ASP.NET Core + SQLite) y un
 **cliente Windows Forms** que se ejecuta una vez por jugador.
 
-Esquema de la arquitectura y requisitos: [`Arquitectura_QuizArena.pdf`](Arquitectura_QuizArena.pdf).
 
 ## Cómo ejecutarlo
 
