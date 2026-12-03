@@ -5,13 +5,16 @@ namespace QuizArena.Cliente;
 // Crear una sala, ver las salas públicas o entrar con un código.
 public class LobbyForm : Form
 {
+    // Quién soy (id y nombre) según el servidor.
     readonly SesionDto yo;
     readonly TextBox txtNombre, txtCodigo;
     readonly CheckBox chkPrivada, chkEquipos;
     readonly ComboBox cboPreguntas, cboCategoria;
     readonly ListBox lstSalas;
     readonly Label lblEstado;
+    // Temporizador que recarga la lista de salas cada 3 s.
     readonly System.Windows.Forms.Timer refresco = new() { Interval = 3000 };
+    // Salas mostradas en la lista (mismo orden que lstSalas).
     List<SalaResumenDto> salas = new();
 
     public LobbyForm(SesionDto sesion)
@@ -31,6 +34,7 @@ public class LobbyForm : Form
         cboPreguntas = Estilo.Poner(this, Combo("5", "10", "15"), 20, 250, 100, 28);
         Estilo.Etiqueta(this, "Categoría", 140, 225, 120);
         cboCategoria = Estilo.Poner(this, Combo("Todas"), 140, 250, 220, 28);
+        // POST api/salas: crea la sala y entra en ella.
         Estilo.Boton(this, "Crear sala", 20, 300, 340, Estilo.Verde).Click += async (_, _) =>
             await Entrar(() => Api.Post<string>("api/salas", new CrearSalaDto(txtNombre.Text, chkPrivada.Checked,
                 chkEquipos.Checked, int.Parse(cboPreguntas.Text), cboCategoria.SelectedIndex > 0 ? cboCategoria.Text : null)));
@@ -51,6 +55,7 @@ public class LobbyForm : Form
         lblEstado = Estilo.Etiqueta(this, "", 20, 360, 780, 50);
         lblEstado.ForeColor = Estilo.Suave;
 
+        // Al abrir la ventana: cargar categorías (GET), cargar salas (GET) y empezar el refresco automático.
         refresco.Tick += async (_, _) => await CargarSalas();
         Shown += async (_, _) =>
         {
@@ -62,6 +67,7 @@ public class LobbyForm : Form
         FormClosed += (_, _) => refresco.Dispose();
     }
 
+    // Crea un desplegable de solo lectura con las opciones dadas.
     static ComboBox Combo(params string[] opciones)
     {
         var combo = new ComboBox { DropDownStyle = ComboBoxStyle.DropDownList, FlatStyle = FlatStyle.Flat, BackColor = Estilo.Tarjeta, ForeColor = Estilo.Texto };
@@ -70,6 +76,7 @@ public class LobbyForm : Form
         return combo;
     }
 
+    // GET api/salas: lista de salas públicas en espera.
     async Task CargarSalas()
     {
         try
@@ -82,6 +89,7 @@ public class LobbyForm : Form
         catch (Exception ex) { lblEstado.Text = ex.Message; }
     }
 
+    // POST api/salas/{codigo}/jugadores: unirse con el código.
     Task Unirse(string codigo) => Entrar(() => Api.Post<string>($"api/salas/{codigo}/jugadores"));
 
     // Crea o se une a una sala y abre la sala; al cerrarla, vuelve aquí.

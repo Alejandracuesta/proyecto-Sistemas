@@ -6,6 +6,7 @@ namespace QuizArena.Cliente;
 public class SalaForm : Form
 {
     readonly SesionDto yo;
+    // "api/salas/{codigo}": base de todas las peticiones de esta sala.
     readonly string ruta;
     readonly Label lblSala, lblFase, lblTiempo, lblPregunta, lblInfo, lblEnhorabuena;
     readonly Button[] opciones = new Button[4];
@@ -14,8 +15,12 @@ public class SalaForm : Form
     readonly TextBox txtChat;
     readonly Panel pnlPodio;
     readonly Label[] podioNombres = new Label[3], podioBloques = new Label[3];
+    // Polling: cada 0,7 s se pide el estado de la sala al servidor (GET).
     readonly System.Windows.Forms.Timer sondeo = new() { Interval = 700 };
+    // Último estado recibido del servidor.
     EstadoSalaDto? estado;
+    // ocupado: hay una petición en curso (no se solapan); salido: ya se ha salido de la sala;
+    // felicitado: ya se mostró el mensaje de enhorabuena; ultimaCorregida: para sonar el acierto/fallo una sola vez.
     bool ocupado, salido, felicitado;
     int ultimaCorregida;
 
@@ -31,6 +36,7 @@ public class SalaForm : Form
         lblTiempo = Estilo.Etiqueta(this, "--", 780, 14, 100, 40, 18, true);
         (lblTiempo.BackColor, lblTiempo.ForeColor, lblTiempo.TextAlign) = (Estilo.Amarillo, Estilo.Fondo, ContentAlignment.MiddleCenter);
 
+        // Pregunta y los 4 botones de respuesta (A, B, C, D) en una cuadrícula 2x2.
         lblPregunta = Estilo.Etiqueta(this, "", 20, 80, 860, 95, 14, true);
         (lblPregunta.BackColor, lblPregunta.ForeColor, lblPregunta.TextAlign) = (Color.White, Estilo.Fondo, ContentAlignment.MiddleCenter);
         for (int i = 0; i < 4; i++)
@@ -42,9 +48,11 @@ public class SalaForm : Form
             opciones[i].Click += async (_, _) => await Responder(letra);
         }
         lblInfo = Estilo.Etiqueta(this, "", 20, 318, 650, 50);
+        // Solo en equipos: confirmar el voto del equipo (POST confirmacion).
         btnConfirmar = Estilo.Boton(this, "Confirmar equipo", 680, 320, 200, Estilo.Verde);
         btnConfirmar.Click += async (_, _) => await Enviar(() => Api.Post(ruta + "/confirmacion"));
 
+        // Lista de jugadores / clasificación y botones de la sala (PUT preparado, POST partida).
         lstJugadores = Estilo.Lista(this, 20, 380, 640, 200);
         lstJugadores.Font = new Font("Segoe UI", 10.5F);
         btnPreparado = Estilo.Boton(this, "Estoy preparado", 680, 380, 200, Estilo.Azul);
@@ -82,6 +90,7 @@ public class SalaForm : Form
             podioNombres[i].TextAlign = ContentAlignment.BottomCenter;
         }
 
+        // Al abrir: música y empezar el polling. Al cerrar: parar todo y salir de la sala (DELETE jugadores).
         TextoMusica();
         sondeo.Tick += async (_, _) => await Refrescar();
         Shown += async (_, _) => { Estilo.Musica(true); await Refrescar(); sondeo.Start(); };
@@ -97,6 +106,7 @@ public class SalaForm : Form
 
     void TextoMusica() => btnMusica.Text = Estilo.MusicaActivada ? "♪ Silenciar" : "♪ Música";
 
+    // Pide el estado al servidor (GET) y repinta la ventana. Si ya hay una petición en marcha, no hace nada.
     async Task Refrescar()
     {
         if (ocupado || salido) return;
@@ -106,12 +116,14 @@ public class SalaForm : Form
         finally { ocupado = false; }
     }
 
+    // Ejecuta una acción (POST/PUT) y refresca enseguida; los errores del servidor se muestran en lblInfo.
     async Task Enviar(Func<Task> peticion)
     {
         try { await peticion(); await Refrescar(); }
         catch (Exception ex) { lblInfo.Text = ex.Message; }
     }
 
+    // Pulsar una opción: sonido "pling" y PUT respuesta.
     async Task Responder(string letra)
     {
         if (estado == null || !PuedeResponder(estado)) return;
@@ -119,11 +131,15 @@ public class SalaForm : Form
         await Enviar(() => Api.Put(ruta + "/respuesta", new TextoDto(letra)));
     }
 
+    // Mi fila dentro de la lista de jugadores.
     JugadorDto Mio(EstadoSalaDto e) => e.Jugadores.First(j => j.Id == yo.Id);
 
+    // Individual: si aún no he respondido. Equipos: puedo cambiar el voto hasta que se confirme.
     bool PuedeResponder(EstadoSalaDto e) =>
         e.Fase == "Pregunta" && e.SegundosRestantes > 0 && (e.Equipos ? !Mio(e).Confirmada : Mio(e).Respuesta == null);
 
+    // Pinta toda la ventana a partir del estado recibido. Toda la lógica del juego está en el servidor;
+    // el cliente solo enseña lo que le dice el servidor.
     void Mostrar(EstadoSalaDto e)
     {
         estado = e;
@@ -165,12 +181,14 @@ public class SalaForm : Form
             "Resultados" => mio.AciertoRonda ? $"¡Correcto! +{mio.PuntosRonda} puntos" : $"Incorrecto. La respuesta era la {e.Correcta}",
             _ => ""
         };
+        // Sonido de acierto o fallo, una sola vez por pregunta.
         if (e.Fase == "Resultados" && ultimaCorregida != e.NumeroPregunta)
         {
             ultimaCorregida = e.NumeroPregunta;
             if (mio.AciertoRonda) Estilo.Acierto(); else Estilo.Fallo();
         }
 
+        // Botones de la sala de espera ("Iniciar" solo lo ve el anfitrión).
         btnPreparado.Visible = espera;
         btnPreparado.Text = mio.Preparado ? "No estoy preparado" : "Estoy preparado";
         btnIniciar.Visible = espera && e.AnfitrionId == yo.Id;
@@ -198,6 +216,7 @@ public class SalaForm : Form
         if (nuevas.Length > 0) lista.TopIndex = nuevas.Length - 1;
     }
 
+    // Una fila de la clasificación.
     record Fila(int Puesto, string Nombre, int Puntos, bool Mio, string Extra);
 
     // Clasificación por jugador o por equipo (los empatados a puntos comparten puesto).
@@ -212,6 +231,7 @@ public class SalaForm : Form
         return orden.Select(f => new Fila(orden.FindIndex(o => o.Puntos == f.Puntos) + 1, f.Nombre, f.Puntos, f.Mio, f.Extra)).ToList();
     }
 
+    // Podio con los 3 primeros y mensaje de enhorabuena (con sonido y ventana si has ganado tú).
     void MostrarPodio(List<Fila> ranking)
     {
         for (int i = 0; i < 3; i++)

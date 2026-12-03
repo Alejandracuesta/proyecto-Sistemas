@@ -41,12 +41,15 @@ La API usa los cuatro verbos HTTP:
 | POST | `/api/acceso/registrar` | Crear cuenta |
 | POST | `/api/acceso/sesion` | Iniciar sesión (cookie) |
 | DELETE | `/api/acceso/sesion` | Cerrar sesión |
+| PUT | `/api/acceso/clave` | Cambiar la contraseña |
+| DELETE | `/api/acceso/cuenta` | Borrar la propia cuenta |
 | GET | `/api/categorias` | Categorías disponibles |
 | GET | `/api/salas` | Salas públicas en espera |
 | POST | `/api/salas` | Crear sala |
 | GET | `/api/salas/{codigo}` | Estado de la sala, de la partida y chat |
 | POST | `/api/salas/{codigo}/jugadores` | Unirse a la sala |
 | DELETE | `/api/salas/{codigo}/jugadores` | Salir de la sala |
+| DELETE | `/api/salas/{codigo}/jugadores/{jugadorId}` | Expulsar a un jugador (anfitrión) |
 | PUT | `/api/salas/{codigo}/preparado` | Marcar o desmarcar «preparado» |
 | POST | `/api/salas/{codigo}/partida` | Iniciar partida o revancha (anfitrión) |
 | PUT | `/api/salas/{codigo}/respuesta` | Responder o cambiar el voto (A–D) |
@@ -66,7 +69,7 @@ Errores: 400 datos no válidos, 401 sin sesión, 403 sin permiso, 404 no existe,
    recurso compartido y un `SemaphoreSlim` hace que solo una operación la modifique a la vez
    (por ejemplo, 13 jugadores entrando a la vez en una sala de 12: entran 11 y 2 reciben 409).
 
-## Estructura (menos de 1.000 líneas de C#)
+## Estructura (unas 1.150 líneas de C#, comentarios incluidos)
 
 ```text
 QuizArena.Servidor/   Program.cs (endpoints), Motor.cs (reglas y supervisor),
