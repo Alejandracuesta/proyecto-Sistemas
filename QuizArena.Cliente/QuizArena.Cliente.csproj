@@ -13,6 +13,8 @@
   <ItemGroup>
     <!-- Mismos contratos (DTO) que el servidor, sin duplicar código -->
     <Compile Include="..\QuizArena.Servidor\Contratos.cs" Link="Contratos.cs" />
+    <!-- DataAccess.cs es codigo generado por una herramienta y no se usa: no se compila -->
+    <Compile Remove="DataAccess.cs" />
   </ItemGroup>
 
 </Project>
